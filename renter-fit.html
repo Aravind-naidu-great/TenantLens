@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Renter Fit Assistant — TenantLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>TenantLens</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="features.html">Features</a>
+          <a href="visualizations.html">Visualizations</a>
+          <a href="renter-fit.html" aria-current="page">Renter Fit Assistant</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <span class="toggle"
+            ><span class="muted">Dark</span>
+            <button
+              type="button"
+              class="switch on"
+              id="theme-toggle"
+              aria-label="Toggle light and dark theme"
+            ></button
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 class="page-title">Renter Fit Assistant</h1>
+      <p class="lede">
+        Guided assistant space for renter preferences, risk checks, and budget clarity with live Botpress chat support.
+      </p>
+      <div class="card">
+        <p style="margin: 0; color: var(--muted)">
+          The chatbot is active on this page. Ask about property reputation, lease risks, scam patterns, and move-in
+          cost signals to simulate your final assistant experience.
+        </p>
+      </div>
+      <div class="card" style="margin-top: 16px">
+        <p style="margin: 0; color: var(--muted)">
+          The assistant is grounded on a sample tenant-intelligence dataset covering renters, properties, reviews, scam
+          reports, and scam evidence so responses stay relevant to your project domain.
+        </p>
+      </div>
+    </main>
+
+    <script src="theme.js"></script>
+      <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/19/19/20260419192852-60LERLHG.js" defer></script>
+  </body>
+</html>

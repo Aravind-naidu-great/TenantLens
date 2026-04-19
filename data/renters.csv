@@ -1,0 +1,11 @@
+renter_id,email,password_hash,display_name
+R001,ava.chen@example.com,hash_01,Avani Chen
+R002,mason.lee@example.com,hash_02,Mason Lee
+R003,sofia.ramirez@example.com,hash_03,Sofia Ramirez
+R004,liam.patel@example.com,hash_04,Liam Patel
+R005,emma.nguyen@example.com,hash_05,Emma Nguyen
+R006,noah.wilson@example.com,hash_06,Noah Wilson
+R007,olivia.khan@example.com,hash_07,Olivia Khan
+R008,elijah.brown@example.com,hash_08,Elijah Brown
+R009,isabella.jones@example.com,hash_09,Isabella Jones
+R010,james.davis@example.com,hash_10,James Davis

@@ -1,0 +1,11 @@
+evidence_id,scam_report_id,file_url,file_type
+SE001,SR001,https://cdn.example.com/evidence/sr001-screenshot1.png,image/png
+SE002,SR002,https://cdn.example.com/evidence/sr002-chatlog.pdf,application/pdf
+SE003,SR003,https://cdn.example.com/evidence/sr003-id-card.jpg,image/jpeg
+SE004,SR004,https://cdn.example.com/evidence/sr004-map-compare.png,image/png
+SE005,SR005,https://cdn.example.com/evidence/sr005-email-thread.pdf,application/pdf
+SE006,SR006,https://cdn.example.com/evidence/sr006-sublease-contract.jpg,image/jpeg
+SE007,SR007,https://cdn.example.com/evidence/sr007-payment-request.png,image/png
+SE008,SR008,https://cdn.example.com/evidence/sr008-room-size-video.mp4,video/mp4
+SE009,SR009,https://cdn.example.com/evidence/sr009-duplicate-listing.png,image/png
+SE010,SR010,https://cdn.example.com/evidence/sr010-broker-chat.pdf,application/pdf

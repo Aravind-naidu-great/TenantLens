@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — TenantLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>TenantLens</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About Us</a>
+          <a href="features.html">Features</a>
+          <a href="visualizations.html">Visualizations</a>
+          <a href="renter-fit.html">Renter Fit Assistant</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <span class="toggle"
+            ><span class="muted">Dark</span>
+            <button
+              type="button"
+              class="switch on"
+              id="theme-toggle"
+              aria-label="Toggle light and dark theme"
+            ></button
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 class="page-title">About Our Team</h1>
+      <p class="lede">
+        We are building a renter-first platform that uses transparency, community intelligence, and AI
+        tools to help people make safer housing decisions.
+      </p>
+
+      <h2 class="section-title">Team Members</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>Mahammad Siraj Cheruvu</h3>
+          <p class="role">Project Lead</p>
+          <p>Coordinated planning, product vision, and final integration.</p>
+        </article>
+        <article class="card">
+          <h3>Lakshmi Narayana Nallamothu</h3>
+          <p class="role">Frontend Developer</p>
+          <p>Built responsive UI, theme system, and interaction behavior.</p>
+        </article>
+        <article class="card">
+          <h3>Venkateswararao Jannegorla</h3>
+          <p class="role">Data &amp; AI Analyst</p>
+          <p>Defined AI feature flows, risk logic, and model-facing inputs.</p>
+        </article>
+        <article class="card">
+          <h3>Aravind Polavarapu</h3>
+          <p class="role">Documentation &amp; QA</p>
+          <p>Prepared documentation, validation notes, and review feedback.</p>
+        </article>
+      </div>
+
+      <section style="margin-top: 34px">
+        <h2 class="section-title">GitHub Repository</h2>
+        <p class="lede" style="margin-bottom: 14px">
+          Source materials and collaboration for this course prototype:
+        </p>
+        <a class="github-link" href="https://github.com/Aravind-naidu-great">github.com/Aravind-naidu-great</a>
+      </section>
+
+      <section style="margin-top: 34px">
+        <h2 class="section-title">Logical Data Model</h2>
+        <div class="card">
+          <p style="margin: 0 0 14px; color: var(--muted)">
+            Our application data includes <strong style="color: var(--text)">at least two one-to-many</strong>
+            relationships — for example,
+            <strong style="color: var(--text)">one Property → many Reviews</strong> and
+            <strong style="color: var(--text)">one Landlord → many Properties</strong>. Replace the placeholder
+            below with your ERD image; label primary and foreign keys as required by the assignment.
+          </p>
+          <img
+            src="assets/data-model.png"
+            alt="Logical data model showing entities and one-to-many relationships"
+            style="max-width: 100%; border-radius: var(--radius); margin-top: 14px"
+          />
+        </div>
+      </section>
+
+    </main>
+
+    <script src="theme.js"></script>
+      <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/19/19/20260419192852-60LERLHG.js" defer></script>
+  </body>
+</html>

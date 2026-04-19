@@ -1,0 +1,11 @@
+scam_report_id,property_id,renter_id,scam_type,description,date_reported,severity_score,status
+SR001,P001,R003,Photos Mismatch,Listing photos showed renovated kitchen but actual unit was outdated,2026-01-05,62,open
+SR002,P002,R004,Deposit Scam,Requested deposit before showing and stopped responding after payment request,2026-01-22,88,investigating
+SR003,P003,R001,Fake Broker / Landlord,Agent could not prove ownership and used different names,2026-02-01,74,open
+SR004,P004,R006,Fake Listing,Address belonged to another building with no vacancy,2026-02-19,91,confirmed
+SR005,P005,R002,Landlord Disappeared,No response after signed intent and transfer request,2026-02-26,79,investigating
+SR006,P006,R008,Illegal Sublease Fraud,Unit was sublet without owner consent,2026-03-07,83,open
+SR007,P007,R005,Deposit Scam,Asked for application and holding fee through personal wallet app,2026-03-19,86,confirmed
+SR008,P008,R009,Photos Mismatch,Actual unit size significantly smaller than listing,2026-03-27,55,resolved
+SR009,P009,R010,Fake Listing,Listing reused old photos from another city,2026-04-04,89,confirmed
+SR010,P010,R007,Fake Broker / Landlord,Broker refused official lease draft and only accepted cash,2026-04-12,77,investigating

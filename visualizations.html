@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizations — TenantLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>TenantLens</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="features.html">Features</a>
+          <a href="visualizations.html" aria-current="page">Visualizations</a>
+          <a href="renter-fit.html">Renter Fit Assistant</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <span class="toggle"
+            ><span class="muted">Dark</span>
+            <button
+              type="button"
+              class="switch on"
+              id="theme-toggle"
+              aria-label="Toggle light and dark theme"
+            ></button
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 class="page-title">Data visualizations</h1>
+      <p class="lede">
+        Interactive dashboards for renter intelligence using meaningful sample data from reviews, scam reports, and
+        lease-risk analysis.
+      </p>
+
+      <div class="grid two">
+        <article class="card">
+          <h3 style="margin-bottom: 8px">Average Rent by City</h3>
+          <p style="margin: 0 0 12px; color: var(--muted)">Monthly rent trend from sampled tenant reviews.</p>
+          <div style="position: relative; height: 280px">
+            <canvas id="rentByCityChart" aria-label="Average rent by city"></canvas>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 style="margin-bottom: 8px">Scam Report Types</h3>
+          <p style="margin: 0 0 12px; color: var(--muted)">Distribution of reported fraud categories.</p>
+          <div style="position: relative; height: 280px">
+            <canvas id="scamTypeChart" aria-label="Scam report types distribution"></canvas>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 style="margin-bottom: 8px">Lease Risk Trend (Jan-Apr 2026)</h3>
+          <p style="margin: 0 0 12px; color: var(--muted)">Average AI lease-risk score over recent uploads.</p>
+          <div style="position: relative; height: 280px">
+            <canvas id="leaseRiskChart" aria-label="Lease risk trend"></canvas>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 style="margin-bottom: 8px">Review Volume by City</h3>
+          <p style="margin: 0 0 12px; color: var(--muted)">Number of review submissions by location.</p>
+          <div style="position: relative; height: 280px">
+            <canvas id="reviewVolumeChart" aria-label="Review volume by city"></canvas>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <script src="theme.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+      Chart.defaults.color = "rgba(244, 246, 251, 0.82)";
+      Chart.defaults.borderColor = "rgba(255, 255, 255, 0.08)";
+      if (document.body.classList.contains("light")) {
+        Chart.defaults.color = "rgba(15, 23, 42, 0.82)";
+      }
+
+      const cityLabels = ["Chicago", "Austin", "Columbus", "Seattle", "Denver"];
+      const avgRentData = [1450, 1380, 1190, 1820, 1650];
+
+      new Chart(document.getElementById("rentByCityChart"), {
+        type: "bar",
+        data: {
+          labels: cityLabels,
+          datasets: [
+            {
+              label: "Average Monthly Rent (USD)",
+              data: avgRentData,
+              backgroundColor: "rgba(59, 130, 246, 0.72)",
+              borderColor: "rgba(59, 130, 246, 1)",
+              borderWidth: 1,
+              borderRadius: 8
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+
+      new Chart(document.getElementById("scamTypeChart"), {
+        type: "pie",
+        data: {
+          labels: ["Deposit Scam", "Fake Listing", "Fake Broker", "Photos Mismatch", "Other"],
+          datasets: [
+            {
+              data: [2, 2, 2, 2, 2],
+              backgroundColor: [
+                "rgba(239, 68, 68, 0.8)",
+                "rgba(245, 158, 11, 0.8)",
+                "rgba(59, 130, 246, 0.8)",
+                "rgba(16, 185, 129, 0.8)",
+                "rgba(139, 92, 246, 0.8)"
+              ],
+              borderColor: "rgba(255, 255, 255, 0.18)",
+              borderWidth: 1
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false
+        }
+      });
+
+      new Chart(document.getElementById("leaseRiskChart"), {
+        type: "line",
+        data: {
+          labels: ["Jan", "Feb", "Mar", "Apr"],
+          datasets: [
+            {
+              label: "Avg Lease Risk Score",
+              data: [58, 64, 69, 73],
+              borderColor: "rgba(236, 72, 153, 0.95)",
+              backgroundColor: "rgba(236, 72, 153, 0.2)",
+              fill: true,
+              tension: 0.35,
+              pointRadius: 4
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              min: 0,
+              max: 100,
+              ticks: { stepSize: 20 }
+            }
+          }
+        }
+      });
+
+      new Chart(document.getElementById("reviewVolumeChart"), {
+        type: "bar",
+        data: {
+          labels: cityLabels,
+          datasets: [
+            {
+              label: "Review Count",
+              data: [2, 2, 2, 2, 2],
+              backgroundColor: "rgba(16, 185, 129, 0.72)",
+              borderColor: "rgba(16, 185, 129, 1)",
+              borderWidth: 1,
+              borderRadius: 8
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+    </script>
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/19/19/20260419192852-60LERLHG.js" defer></script>
+  </body>
+</html>

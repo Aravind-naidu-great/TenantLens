@@ -1,0 +1,11 @@
+property_id,building_name,address,city,country,landlord_name,management_company
+P001,Lakeview Towers,1200 N Pine St,Chicago,USA,Harold Kent,WindyCity Management
+P002,Riverbend Flats,88 Barton Ave,Austin,USA,Sandra Miles,LoneStar Living
+P003,Maple Court,410 W 8th St,Columbus,USA,Victor Hale,Buckeye Property Co
+P004,Harbor Point,72 Elliott Bay Rd,Seattle,USA,Grace Nolan,RainCity Homes
+P005,Sunridge Lofts,550 Blake St,Denver,USA,Derek Vaughn,MileHigh Rentals
+P006,Cedar Commons,19 Cedar Ln,Dallas,USA,Monica Price,UrbanNest Group
+P007,Willow Park,233 Willow Dr,Phoenix,USA,Arjun Mehta,DesertPeak Realty
+P008,Parkline Residences,640 King Blvd,Atlanta,USA,Linda Foreman,PeachState Property
+P009,Stonegate Homes,12 Rosemont Rd,Boston,USA,Timothy Black,BayLine Housing
+P010,Northstar Heights,905 Aurora Ave,Minneapolis,USA,Nina Alvarez,NorthGrid Management

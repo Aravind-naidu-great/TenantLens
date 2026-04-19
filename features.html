@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Features — TenantLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>TenantLens</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="features.html" aria-current="page">Features</a>
+          <a href="visualizations.html">Visualizations</a>
+          <a href="renter-fit.html">Renter Fit Assistant</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <span class="toggle"
+            ><span class="muted">Dark</span>
+            <button
+              type="button"
+              class="switch on"
+              id="theme-toggle"
+              aria-label="Toggle light and dark theme"
+            ></button
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 class="page-title">MVP feature set</h1>
+      <p class="lede">
+        Mapped from the Tenant Intelligence Platform PRD: reputation at a glance, structured reviews, AI lease scanning,
+        scam reporting, and true-cost estimation.
+      </p>
+      <div class="grid two">
+        <article class="card">
+          <h3>Building / landlord reputation</h3>
+          <p>
+            Search by address or landlord, view category scores (maintenance, fees, deposits), alerts, and review
+            volume.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Structured tenant reviews</h3>
+          <p>
+            Anonymous, structured submissions with lease context, issue tags, maintenance timing, and financial detail
+            for trustworthy signals.
+          </p>
+        </article>
+        <article class="card">
+          <h3>AI lease red-flag scanner</h3>
+          <p>Upload PDFs or text; surface clause risks, severity, and suggested follow-up questions for renters.</p>
+        </article>
+        <article class="card">
+          <h3>Scam reporting &amp; true cost</h3>
+          <p>Fraud intake separate from reviews, plus rollups of monthly and move-in costs for fair comparisons.</p>
+        </article>
+      </div>
+    </main>
+
+    <script src="theme.js"></script>
+      <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/19/19/20260419192852-60LERLHG.js" defer></script>
+  </body>
+</html>

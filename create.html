@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create — TenantLens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>TenantLens</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="features.html">Features</a>
+          <a href="visualizations.html">Visualizations</a>
+          <a href="renter-fit.html">Renter Fit Assistant</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <span class="toggle"
+            ><span class="muted">Dark</span>
+            <button
+              type="button"
+              class="switch on"
+              id="theme-toggle"
+              aria-label="Toggle light and dark theme"
+            ></button
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1 class="page-title">Create (static prototype)</h1>
+      <p class="lede">
+        In production, renters would submit structured reviews with lease metadata; landlords may onboard properties with
+        verification documents. This page demonstrates navigation only for the Look &amp; Feel milestone.
+      </p>
+      <div class="card">
+        <p style="margin: 0 0 12px; color: var(--muted)"><strong style="color: var(--text)">Planned flow:</strong></p>
+        <ul style="margin: 0; padding-left: 1.2rem; color: var(--muted)">
+          <li>Select property context (building, landlord, lease window).</li>
+          <li>Attach optional evidence for disputes or verification.</li>
+          <li>Persist normalized records into Property, Review, and Landlord tables (future API).</li>
+        </ul>
+      </div>
+      <div class="btn-row" style="margin-top: 22px">
+        <a class="btn secondary" href="read.html">Next: Read</a>
+        <a class="btn secondary" href="index.html">Back home</a>
+      </div>
+    </main>
+
+    <script src="theme.js"></script>
+      <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/19/19/20260419192852-60LERLHG.js" defer></script>
+  </body>
+</html>
